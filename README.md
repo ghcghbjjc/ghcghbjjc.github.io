@@ -1,6 +1,6 @@
 # A Somehow Portfolio
 
-**Live Site:** [https://github.io](https://github.io)
+**Live Site:** [https://ghcghbjjc.github.io](https://ghcghbjjc.github.io)
 
 ## About
 Welcome to my personal portfolio! I am an aspiring game developer and UI/UX designer passionate  about building interactive experiences, gameplay mechanics, and software simulations. This site showcases my playable projects, designs and technical experiments.

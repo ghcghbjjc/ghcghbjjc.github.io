@@ -1,5 +1,14 @@
+
+
+img {
+    display: block;
+    margin: 0 auto;
+    padding-top: 100px;
+}
+
 p {
-    font-size: 18;
+    font-size: 30px;
     color: #947b85;
     font-family: Calibri;
+    text-align: center;
 }
